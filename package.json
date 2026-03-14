@@ -6,9 +6,13 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "embed": "tsx scripts/embed-portfolio.ts",
     "lint": "eslint"
   },
   "dependencies": {
+    "@pinecone-database/pinecone": "^7.1.0",
+    "dotenv": "^17.3.1",
+    "groq-sdk": "^0.37.0",
     "next": "16.1.6",
     "openai": "^6.22.0",
     "react": "19.2.3",
@@ -22,6 +26,8 @@
     "eslint": "^9",
     "eslint-config-next": "16.1.6",
     "tailwindcss": "^4",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
     "typescript": "^5"
   }
 }
